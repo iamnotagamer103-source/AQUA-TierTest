@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[1.21+] AQUA TierTest Server</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">A</div>
+    <div>
+      <h1>[1.21+] AQUA TierTest Server</h1>
+      <span>Minecraft PvP Tier List</span>
+    </div>
+  </div>
+  <nav>
+    <a href="#rankings">Rankings</a>
+    <a href="#tiers">Tiers</a>
+    <a href="#info">Info</a>
+    <button id="themeBtn">☀</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <p class="eyebrow">AQUA TIERTEST</p>
+    <h2>Find the best <span>players.</span></h2>
+    <p class="heroText">Browse Minecraft PvP rankings for the [1.21+] AQUA TierTest Server.</p>
+    <div class="heroBtns">
+      <a class="primary" href="#rankings">View Rankings</a>
+      <a class="secondary" href="#tiers">Explore Tiers</a>
+    </div>
+  </div>
+  <div class="heroCard">
+    <div class="serverDot"></div>
+    <b>SERVER STATUS</b>
+    <strong>ONLINE</strong>
+    <small>play.aquatiertest.net</small>
+  </div>
+</section>
+
+<main>
+<section id="rankings" class="section">
+  <div class="sectionHead">
+    <div><p class="eyebrow">LEADERBOARD</p><h3>Top Players</h3></div>
+    <input id="search" placeholder="Search player..." autocomplete="off">
+  </div>
+  <div class="tableWrap">
+    <table>
+      <thead><tr><th>#</th><th>Player</th><th>Tier</th><th>Points</th><th>Region</th></tr></thead>
+      <tbody id="players"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="tiers" class="section">
+  <div class="sectionHead"><div><p class="eyebrow">RANK SYSTEM</p><h3>Tier List</h3></div></div>
+  <div class="tierGrid">
+    <div class="tier t1"><b>T1</b><span>Elite</span><em>Top level</em></div>
+    <div class="tier t2"><b>T2</b><span>Master</span><em>Exceptional</em></div>
+    <div class="tier t3"><b>T3</b><span>Advanced</span><em>Very strong</em></div>
+    <div class="tier t4"><b>T4</b><span>Skilled</span><em>Strong</em></div>
+    <div class="tier t5"><b>T5</b><span>Competent</span><em>Solid</em></div>
+  </div>
+</section>
+
+<section id="info" class="info">
+  <div><p class="eyebrow">ABOUT</p><h3>AQUA TierTest</h3><p>A community-driven ranking hub for Minecraft PvP players. Add your own players and results in <code>script.js</code>.</p></div>
+  <div class="stats"><div><b>1.21+</b><span>Version</span></div><div><b>5</b><span>Tier levels</span></div><div><b>24/7</b><span>Rankings</span></div></div>
+</section>
+</main>
+
+<footer>© 2026 AQUA TierTest Server · Built for the community</footer>
+<script src="script.js"></script>
+</body>
+</html>
